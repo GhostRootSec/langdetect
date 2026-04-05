@@ -8,7 +8,9 @@ Security fixes are applied to the latest version on `main`.
 
 Please do not open public issues for vulnerabilities.
 
-Report vulnerabilities by email to: security@example.com
+Use GitHub Security Advisories for private reporting when available. If that is
+not available, contact the maintainer directly through the repository owner
+account on GitHub.
 
 Include:
 
