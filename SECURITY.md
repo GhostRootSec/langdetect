@@ -1,0 +1,20 @@
+# Security Policy
+
+## Supported Versions
+
+Security fixes are applied to the latest version on `main`.
+
+## Reporting a Vulnerability
+
+Please do not open public issues for vulnerabilities.
+
+Report vulnerabilities by email to: security@example.com
+
+Include:
+
+- A description of the issue
+- Steps to reproduce
+- Impact assessment
+- Suggested mitigation (if known)
+
+You can expect an acknowledgment within 72 hours.

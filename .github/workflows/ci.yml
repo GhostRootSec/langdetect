@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install package
+        run: pip install -e .
+
+      - name: Syntax check
+        run: python -m py_compile langdetect.py
+
+      - name: CLI smoke test
+        run: |
+          printf 'print("hi")\n' > /tmp/sample.py
+          langdetect /tmp/sample.py
